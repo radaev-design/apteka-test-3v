@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лотос Фарм — аптека в Астрахани · Вариант 1 — Классический маркетплейс</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <button class="city">📍 Астрахань</button>
+  <span>Бесплатная доставка от 1500 ₽ · Самовывоз через 30 минут</span>
+  <a href="tel:+7 (8512) 00-00-00">+7 (8512) 00-00-00</a>
+</div></div>
+<header class="head"><div class="wrap">
+  <a class="logo" href="#"><span class="mark">✚</span>Лотос Фарм</a>
+  <button class="catbtn" onclick="document.getElementById('cats').scrollIntoView({behavior:'smooth'})">☰ Каталог</button>
+  <form id="searchForm" class="search"><input id="search" placeholder="Поиск лекарств, витаминов, косметики…"><button>Найти</button></form>
+  <a class="hicon" href="#pharm">🏥<small>Аптеки</small></a>
+  <a class="hicon" href="#">♡<small>Избранное</small></a>
+  <a class="hicon cart" href="#">🛒<i class="cart-count">0</i><small class="cart-sum">Корзина</small></a>
+</div></header>
+
+<main class="wrap">
+  <section class="banners">
+    <div class="b main"><div><span class="tag">Акция недели</span><h1>Скидки до 30% на витамины</h1><p>Готовимся к зиме вместе — витамины D, C, Омега‑3 и магний по выгодным ценам.</p><a href="#" data-cat="Витамины" class="btn">Выбрать витамины</a></div><span class="art">🍊</span></div>
+    <div class="b side s1"><h3>Доставка за 2 часа</h3><p>по Астрахани</p><span class="art">🛵</span></div>
+    <div class="b side s2"><h3>Забронируйте онлайн</h3><p>заберите в ближайшей аптеке</p><span class="art">🏪</span></div>
+  </section>
+
+  <section id="cats" class="cats"><a href="#" class="cat" data-cat="Простуда и грипп"><span>🤧</span>Простуда и грипп</a><a href="#" class="cat" data-cat="Обезболивающие"><span>💊</span>Обезболивающие</a><a href="#" class="cat" data-cat="Витамины"><span>🍊</span>Витамины</a><a href="#" class="cat" data-cat="Мама и малыш"><span>👶</span>Мама и малыш</a><a href="#" class="cat" data-cat="Красота и уход"><span>🌸</span>Красота и уход</a><a href="#" class="cat" data-cat="Медтехника"><span>🩺</span>Медтехника</a><a href="#" class="cat" data-cat="Первая помощь"><span>🩹</span>Первая помощь</a><a href="#" class="cat" data-cat="Антибиотики"><span>🧪</span>Антибиотики</a></section>
+
+  <section id="catalog">
+    <h2 id="gridTitle">Популярное сегодня</h2>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section class="perks">
+    <div><b>✓ Только оригинал</b><p>Работаем с официальными дистрибьюторами</p></div>
+    <div><b>✓ Консультация фармацевта</b><p>Бесплатно по телефону и в чате</p></div>
+    <div><b>✓ Цены как на сайте</b><p>В любой аптеке сети</p></div>
+    <div><b>✓ Бонусная карта</b><p>Возвращаем до 5% баллами</p></div>
+  </section>
+
+  <section id="pharm" class="pharm">
+    <div><h2>Аптеки в Астрахани</h2><p>Выберите аптеку для самовывоза — заказ будет готов через 30 минут.</p><ul><li><div><b>ул. Кирова, 00</b><small>Кировский р-н</small></div><span class="hrs h24">Круглосуточно</span></li><li><div><b>ул. Савушкина, 00</b><small>Советский р-н</small></div><span class="hrs">08:00–22:00</span></li><li><div><b>ул. Татищева, 00</b><small>Ленинский р-н</small></div><span class="hrs">08:00–22:00</span></li><li><div><b>ул. Боевая, 00</b><small>Советский р-н</small></div><span class="hrs h24">Круглосуточно</span></li><li><div><b>ул. Звёздная, 00</b><small>Трусовский р-н</small></div><span class="hrs">09:00–21:00</span></li></ul></div>
+    <div class="map"><span>🗺️</span><p>Здесь будет карта<br>(Яндекс.Карты)</p></div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#"><span class="mark">✚</span>Лотос Фарм</a><p>Сеть аптек в Астрахани и области</p></div>
+  <div><b>Покупателям</b><a href="#">Доставка и оплата</a><a href="#">Бонусная программа</a><a href="#">Возврат</a></div>
+  <div><b>Компания</b><a href="#">О нас</a><a href="#">Вакансии</a><a href="#">Лицензии</a></div>
+  <div><b>Контакты</b><a href="tel:+7 (8512) 00-00-00">+7 (8512) 00-00-00</a><a href="#">info@example.ru</a></div>
+</div><p class="legal wrap">Имеются противопоказания. Необходимо проконсультироваться со специалистом. Демо‑макет, все данные условные.</p></footer>
+
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
