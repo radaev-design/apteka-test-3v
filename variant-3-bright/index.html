@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лотос Фарм — аптека в Астрахани · Вариант 3 — Яркий современный</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="head"><div class="wrap">
+  <a class="logo" href="#"><span>🪷</span>Лотос Фарм</a>
+  <form id="searchForm" class="search"><span>🔍</span><input id="search" placeholder="Что ищем сегодня?"></form>
+  <button class="city">📍 Астрахань</button>
+  <a href="#" class="cartbtn">🛍 <span class="cart-sum">Корзина</span><i class="cart-count">0</i></a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="htext">
+    <span class="pill">⚡ Доставка от 60 минут</span>
+    <h1>Аптека, которая<br>приезжает к вам</h1>
+    <p>Заказывайте лекарства, витамины и уход онлайн — привезём по Астрахани или соберём в ближайшей аптеке.</p>
+    <div class="hbtns"><a href="#catalog" class="btn">За покупками</a><a href="#pharm" class="btn ghost">Аптеки на карте</a></div>
+  </div>
+  <div class="hcards">
+    <div class="hc c1"><span>💊</span><b>−20%</b><small>на обезболивающие</small></div>
+    <div class="hc c2"><span>🎁</span><b>+500</b><small>бонусов за первый заказ</small></div>
+    <div class="hc c3"><span>👩‍⚕️</span><b>24/7</b><small>чат с фармацевтом</small></div>
+  </div>
+</div></section>
+
+<section class="wrap"><div class="chips"><a href="#" class="chip" data-cat="Простуда и грипп"><span>🤧</span>Простуда и грипп</a><a href="#" class="chip" data-cat="Обезболивающие"><span>💊</span>Обезболивающие</a><a href="#" class="chip" data-cat="Витамины"><span>🍊</span>Витамины</a><a href="#" class="chip" data-cat="Мама и малыш"><span>👶</span>Мама и малыш</a><a href="#" class="chip" data-cat="Красота и уход"><span>🌸</span>Красота и уход</a><a href="#" class="chip" data-cat="Медтехника"><span>🩺</span>Медтехника</a><a href="#" class="chip" data-cat="Первая помощь"><span>🩹</span>Первая помощь</a><a href="#" class="chip" data-cat="Антибиотики"><span>🧪</span>Антибиотики</a></div></section>
+
+<section id="catalog" class="wrap">
+  <div class="ghead"><h2 id="gridTitle">Популярное сегодня</h2><a href="#" data-cat="Витамины" class="more">Хиты витаминов →</a></div>
+  <div id="grid" class="grid"></div>
+</section>
+
+<section class="wrap promo">
+  <div><h2>Бонусная карта «Лотос»</h2><p>Копите баллы с каждой покупки и оплачивайте ими до 50% заказа. Оформление — за минуту в приложении.</p><a href="#" class="btn light">Получить карту</a></div>
+  <div class="cardart"><b>Лотос Фарм</b><span>1 250 баллов</span><small>•••• 4021</small></div>
+</section>
+
+<section id="pharm" class="wrap pharm">
+  <h2>Мы рядом</h2>
+  <div class="pgrid"><div class="pc"><span class="hrs h24">Круглосуточно</span><b>ул. Кирова, 00</b><small>Кировский р-н</small><a href="#">Маршрут →</a></div><div class="pc"><span class="hrs">08:00–22:00</span><b>ул. Савушкина, 00</b><small>Советский р-н</small><a href="#">Маршрут →</a></div><div class="pc"><span class="hrs">08:00–22:00</span><b>ул. Татищева, 00</b><small>Ленинский р-н</small><a href="#">Маршрут →</a></div><div class="pc"><span class="hrs h24">Круглосуточно</span><b>ул. Боевая, 00</b><small>Советский р-н</small><a href="#">Маршрут →</a></div><div class="pc"><span class="hrs">09:00–21:00</span><b>ул. Звёздная, 00</b><small>Трусовский р-н</small><a href="#">Маршрут →</a></div></div>
+</section>
+
+<footer><div class="wrap">
+  <a class="logo" href="#"><span>🪷</span>Лотос Фарм</a>
+  <div class="fl"><a href="#">Доставка</a><a href="#">Оплата</a><a href="#">Бонусы</a><a href="#">Контакты</a><a href="tel:+7 (8512) 00-00-00">+7 (8512) 00-00-00</a></div>
+  <p class="legal">Имеются противопоказания. Необходима консультация специалиста. Демо‑макет, данные условные.</p>
+</div></footer>
+
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
