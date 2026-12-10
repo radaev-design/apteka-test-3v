@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лотос Фарм — аптека в Астрахани · Вариант 2 — Минимализм</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="head"><div class="wrap">
+  <a class="logo" href="#">лотос<em>фарм</em></a>
+  <nav><a href="#catalog">Каталог</a><a href="#pharm">Аптеки</a><a href="#">Доставка</a><a href="#">Бонусы</a></nav>
+  <div class="right"><button class="city">Астрахань ▾</button><a href="#" class="cartbtn"><span class="cart-sum">Корзина</span><i class="cart-count">0</i></a></div>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <p class="eyebrow">Аптека рядом с домом · Астрахань</p>
+  <h1>Лекарства и забота —<br><span>без очередей.</span></h1>
+  <form id="searchForm" class="search"><input id="search" placeholder="Название препарата или действующее вещество"><button>Найти →</button></form>
+  <div class="quick"><span>Часто ищут:</span>
+    <a href="#" data-cat="Простуда и грипп">от простуды</a><a href="#" data-cat="Витамины">витамины</a><a href="#" data-cat="Мама и малыш">для детей</a><a href="#" data-cat="Медтехника">тонометры</a></div>
+  <div class="stats"><div><b>12</b><span>аптек в городе</span></div><div><b>30 мин</b><span>сборка заказа</span></div><div><b>15 000+</b><span>товаров</span></div><div><b>24/7</b><span>две аптеки</span></div></div>
+</div></section>
+
+<main class="wrap layout" id="catalog">
+  <aside><h4>Категории</h4><a href="#" class="side" data-cat="Простуда и грипп"><span>🤧</span>Простуда и грипп</a><a href="#" class="side" data-cat="Обезболивающие"><span>💊</span>Обезболивающие</a><a href="#" class="side" data-cat="Витамины"><span>🍊</span>Витамины</a><a href="#" class="side" data-cat="Мама и малыш"><span>👶</span>Мама и малыш</a><a href="#" class="side" data-cat="Красота и уход"><span>🌸</span>Красота и уход</a><a href="#" class="side" data-cat="Медтехника"><span>🩺</span>Медтехника</a><a href="#" class="side" data-cat="Первая помощь"><span>🩹</span>Первая помощь</a><a href="#" class="side" data-cat="Антибиотики"><span>🧪</span>Антибиотики</a>
+    <div class="help"><b>Нужна консультация?</b><p>Фармацевт ответит бесплатно</p><a href="tel:+7 (8512) 00-00-00">+7 (8512) 00-00-00</a></div>
+  </aside>
+  <section>
+    <div class="ghead"><h2 id="gridTitle">Популярное сегодня</h2><span>Цены действуют при заказе на сайте</span></div>
+    <div id="grid" class="grid"></div>
+  </section>
+</main>
+
+<section class="steps"><div class="wrap">
+  <h2>Как сделать заказ</h2>
+  <ol><li><b>01</b><h3>Найдите товар</h3><p>Поиск по названию или действующему веществу</p></li>
+  <li><b>02</b><h3>Выберите аптеку</h3><p>Или оформите доставку на дом</p></li>
+  <li><b>03</b><h3>Получите SMS</h3><p>Заказ собран и ждёт вас 3 дня</p></li>
+  <li><b>04</b><h3>Оплатите на месте</h3><p>Картой, наличными или по СБП</p></li></ol>
+</div></section>
+
+<section id="pharm" class="wrap pharm">
+  <h2>Наши аптеки</h2>
+  <ul><li><div><b>ул. Кирова, 00</b><small>Кировский р-н</small></div><span class="hrs h24">Круглосуточно</span></li><li><div><b>ул. Савушкина, 00</b><small>Советский р-н</small></div><span class="hrs">08:00–22:00</span></li><li><div><b>ул. Татищева, 00</b><small>Ленинский р-н</small></div><span class="hrs">08:00–22:00</span></li><li><div><b>ул. Боевая, 00</b><small>Советский р-н</small></div><span class="hrs h24">Круглосуточно</span></li><li><div><b>ул. Звёздная, 00</b><small>Трусовский р-н</small></div><span class="hrs">09:00–21:00</span></li></ul>
+</section>
+
+<footer><div class="wrap">
+  <a class="logo" href="#">лотос<em>фарм</em></a>
+  <p>Астрахань · +7 (8512) 00-00-00 · info@example.ru</p>
+  <p class="legal">Имеются противопоказания. Необходима консультация специалиста. Демо‑макет, данные условные.</p>
+</div></footer>
+
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
